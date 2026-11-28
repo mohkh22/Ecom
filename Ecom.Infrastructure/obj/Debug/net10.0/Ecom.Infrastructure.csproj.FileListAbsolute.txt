@@ -1,0 +1,13 @@
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\bin\Debug\net10.0\Ecom.Infrastructure.deps.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\bin\Debug\net10.0\Ecom.Infrastructure.dll
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\bin\Debug\net10.0\Ecom.Infrastructure.pdb
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.csproj.AssemblyReference.cache
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.AssemblyInfoInputs.cache
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.AssemblyInfo.cs
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.csproj.CoreCompileInputs.cache
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.dll
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\refint\Ecom.Infrastructure.dll
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.pdb
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\ref\Ecom.Infrastructure.dll
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Inf.F0DC9F73.Up2Date
