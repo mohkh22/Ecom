@@ -11,3 +11,4 @@ F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Core\obj\Debug\net10.0\r
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Core\obj\Debug\net10.0\Ecom.Core.pdb
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Core\obj\Debug\net10.0\ref\Ecom.Core.dll
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Core\obj\Debug\net10.0\Ecom.Core.csproj.Up2Date
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Core\obj\Debug\net10.0\Ecom.Core.sourcelink.json

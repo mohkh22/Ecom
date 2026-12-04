@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F65DC281-0079-4566-AFDE-10C6C91859DB}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F65DC281-0079-4566-AFDE-10C6C91859DB}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Migrations\\20261204001730_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Ecom.Infrastructure\\Data\\Migrations\\20261204001730_SeedData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.infrastructure\\data\\config\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\data\\config\\productconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.infrastructure\\data\\config\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\data\\config\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Migrations\\20261204000947_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Ecom.Infrastructure\\Data\\Migrations\\20261204000947_Initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +31,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Program.cs",
-              "RelativeDocumentMoniker": "Ecom.Api\\Program.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Program.cs",
-              "RelativeToolTip": "Ecom.Api\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Title": "20261204001730_SeedData.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Migrations\\20261204001730_SeedData.cs",
+              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Data\\Migrations\\20261204001730_SeedData.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Migrations\\20261204001730_SeedData.cs",
+              "RelativeToolTip": "Ecom.Infrastructure\\Data\\Migrations\\20261204001730_SeedData.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-28T22:36:07.833Z",
+              "WhenOpened": "2026-12-04T00:17:31.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductConfiguration.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Config\\ProductConfiguration.cs",
+              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Data\\Config\\ProductConfiguration.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Config\\ProductConfiguration.cs",
+              "RelativeToolTip": "Ecom.Infrastructure\\Data\\Config\\ProductConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:16:56.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Config\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Data\\Config\\CategoryConfiguration.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Config\\CategoryConfiguration.cs",
+              "RelativeToolTip": "Ecom.Infrastructure\\Data\\Config\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:16:09.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20261204000947_Initial.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Migrations\\20261204000947_Initial.cs",
+              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Data\\Migrations\\20261204000947_Initial.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Data\\Migrations\\20261204000947_Initial.cs",
+              "RelativeToolTip": "Ecom.Infrastructure\\Data\\Migrations\\20261204000947_Initial.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T00:09:47.475Z",
               "EditorCaption": ""
             }
           ]
