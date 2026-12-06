@@ -10,6 +10,6 @@ namespace Ecom.Core.Entities.product
         public virtual List<Photo> Photos { get; set; } = new List<Photo>();
         public int CategoryId { get; set; }
         [ForeignKey(nameof(CategoryId))]
-        public virtual Category? Category { get; set; } 
+        public virtual Category Category { get; set; } 
     }
 }

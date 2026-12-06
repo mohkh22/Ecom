@@ -5,7 +5,7 @@
         public string Name { get; set; } = null!;
         public string Description { get; set; } = null!;
 
-        public virtual ICollection<Product> Products { get; set; } = new HashSet<Product>();
+        //public virtual ICollection<Product> Products { get; set; } = new HashSet<Product>();
 
     }
 }

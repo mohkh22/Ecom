@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ecom.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fcdeb825252f6d27a76d8f1ef1d054836190d4b0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+12c4b99352744da5e4d127f16b52d2b2c841ebe1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ecom.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ecom.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
