@@ -14,8 +14,10 @@ namespace Ecom.Infrastructure.Data.Config
             builder.Property(x => x.Name).IsRequired().HasMaxLength(30);
             builder.Property(x => x.Description).IsRequired();
             builder.Property(x => x.Id).IsRequired();
+            builder.Property(x => x.NewPrice).IsRequired().HasColumnType("decimal(18,2)"); 
+            builder.Property(x => x.OldPrice).HasColumnType("decimal(18,2)"); 
             builder.HasData(
-                new Product { Id = 1, Name = "test", Description = "test", Price = 10, CategoryId = 1 }
+                new Product { Id = 1, Name = "test", Description = "test", NewPrice = 10, CategoryId = 1 }
                 );
         }
     }

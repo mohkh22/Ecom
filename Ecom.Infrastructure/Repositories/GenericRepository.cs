@@ -10,7 +10,7 @@ namespace Ecom.Infrastructure.Repositories
 {
     public class GenericRepository<T> : IGenericRepository<T> where T : class
     {
-        private readonly AppDbContext _context;
+        protected readonly AppDbContext _context;
 
         public GenericRepository(AppDbContext context)
         {
@@ -23,7 +23,7 @@ namespace Ecom.Infrastructure.Repositories
             await _context.SaveChangesAsync();
         }
 
-        public async Task DeleteAsync(int id)
+        public virtual async Task DeleteAsync(int id)
         {
            var entity = await _context.Set<T>().FindAsync(id);
             _context.Set<T>().Remove(entity);

@@ -1,4 +1,5 @@
 ﻿using Ecom.Core.Interfaces;
+using Ecom.Core.Services;
 using Ecom.Infrastructure.Data;
 using System;
 using System.Collections.Generic;
@@ -15,11 +16,14 @@ namespace Ecom.Infrastructure.Repositories
         public IPhotoRepository PhotoRepository { get; }
 
         private readonly AppDbContext _context;
-        public UnitOfWork(AppDbContext context)
+        private readonly IImageManagementService  _imageservice;
+        public UnitOfWork(AppDbContext context, IImageManagementService imageservice)
         {
             _context = context;
+            _imageservice = imageservice;
+
             CategoryRepository = new CategoryRepository(_context);
-            ProductRepository = new ProductRepository(_context);
+            ProductRepository = new ProductRepository(_context, _imageservice);
             PhotoRepository = new PhotoRepository(_context);
         }
     }

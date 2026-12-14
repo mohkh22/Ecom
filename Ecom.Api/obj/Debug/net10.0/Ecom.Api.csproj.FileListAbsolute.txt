@@ -172,3 +172,16 @@ F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\bin\Debug\net10.0\Ec
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\bin\Debug\net10.0\Ecom.Infrastructure.pdb
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\bin\Debug\net10.0\Ecom.Core.pdb
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\Ecom.Api.sourcelink.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\bin\Debug\net10.0\Ecom.Api.staticwebassets.runtime.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\bin\Debug\net10.0\Ecom.Api.runtimeconfig.dev.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\scopedcss\scopedcss.cache
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\compressed\96cwoyztxh-{0}-rjdcloqhyr-rjdcloqhyr.gz
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\compressed\qs3eefg23f-{0}-jbwsbhetar-jbwsbhetar.gz
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\compressed\e9mc4hdafu-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Api\obj\Debug\net10.0\compressed\4kk3586doo-{0}-s4lgjzma9z-s4lgjzma9z.gz

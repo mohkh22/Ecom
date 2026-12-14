@@ -3,9 +3,11 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace Ecom.Api.Controllers
 {
+    [Route("api/[controller]")]
+    [ApiController]
     public class BaseController : ControllerBase
     {
-        internal readonly IUnitOfWork _unitOfWork;
+        protected readonly IUnitOfWork _unitOfWork;
 
         public BaseController(IUnitOfWork unitOfWork)
         {

@@ -11,7 +11,7 @@ namespace Ecom.Core.Interfaces
         Task<T> GetByIdAsync(int id,params Expression<Func<T,Object>>[] includes);
 
         Task AddAsync(T entity);
-        Task DeleteAsync(int id);
+          Task DeleteAsync(int id);
 
         Task UpdateAsync(T entity); 
 

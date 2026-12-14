@@ -16,3 +16,4 @@ F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\bin\Debug
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\bin\Debug\net10.0\Ecom.Core.pdb
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.sourcelink.json
 F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\obj\Debug\net10.0\Ecom.Infrastructure.genruntimeconfig.cache
+F:\fullstack\BackEnd\Projects\WebAPI_Projects\Ecom\Ecom.Infrastructure\bin\Debug\net10.0\Ecom.Infrastructure.runtimeconfig.dev.json

@@ -14,15 +14,30 @@
         }
 
 
-        public static object ErrorResponse(string message = "Error", int statusCode = 400)
+        public static object ErrorResponse(string? message=null , int statusCode = 400,string? details =null)
         {
             return new
             {
                 success = false,
                 StatusCode = statusCode,
-                Message = message
+                Message = message ?? GetMessageError(statusCode),
+                Details = details
+
+            }; 
+        }
+        private static string? GetMessageError(int statusCode)
+        {
+            return statusCode switch
+            {
+                400 => "Bad Request",
+                401 => "Unauthorized",
+                403 => "Forbidden",
+                404 => "Not Found",
+                500 => "Internal Server Error",
+                _ => null
             };
         }
+
     }
 }
 
