@@ -7,5 +7,6 @@ namespace Ecom.Core.Interfaces
     {
         Task<bool> AddAsync(AddProductDTO addProductDTO); 
         Task<bool> UpdateAsync(UpdateProductDTO updatedProductDTO);
+        Task<IEnumerable<Product>> GetAllAsync(string sort, int? categoryId); 
     }
 }

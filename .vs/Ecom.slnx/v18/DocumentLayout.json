@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\middleware\\exceptionsmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\middleware\\exceptionsmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\helper\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\helper\\responseapi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.core\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|solutionrelative:ecom.core\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,41 +31,57 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Program.cs",
-              "RelativeDocumentMoniker": "Ecom.Api\\Program.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Program.cs",
-              "RelativeToolTip": "Ecom.Api\\Program.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T14:29:04.701Z",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
               "Title": "ExceptionsMiddleware.cs",
               "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Middleware\\ExceptionsMiddleware.cs",
               "RelativeDocumentMoniker": "Ecom.Api\\Middleware\\ExceptionsMiddleware.cs",
               "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Middleware\\ExceptionsMiddleware.cs",
               "RelativeToolTip": "Ecom.Api\\Middleware\\ExceptionsMiddleware.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAA3wF4AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAkwBgAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T14:24:26.113Z",
+              "WhenOpened": "2026-12-14T23:08:29.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAYwCgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:59:11.693Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Ecom.Core\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Ecom.Core\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T22:59:00.899Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ResponseAPI.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Helper\\ResponseAPI.cs",
-              "RelativeDocumentMoniker": "Ecom.Api\\Helper\\ResponseAPI.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Helper\\ResponseAPI.cs",
-              "RelativeToolTip": "Ecom.Api\\Helper\\ResponseAPI.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAhAAAAAAAAAA==",
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Ecom.Api\\Controllers\\ProductController.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Ecom.Api\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAD4vxQAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T14:22:59.232Z",
+              "WhenOpened": "2026-12-14T22:58:18.676Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

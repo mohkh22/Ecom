@@ -22,7 +22,7 @@ namespace Ecom.Api.Middleware
         {
             try
             {
-                ApplySecurity(httpContext); 
+                ApplySecurity(httpContext);
                 if (IsRequestAllowed(httpContext) == false)
                 {
                     httpContext.Response.StatusCode = StatusCodes.Status429TooManyRequests; 
@@ -39,7 +39,7 @@ namespace Ecom.Api.Middleware
             catch (Exception ex)
             {
 
-                httpContext.Response.StatusCode = StatusCodes.Status500InternalServerError; 
+                 httpContext.Response.StatusCode = StatusCodes.Status500InternalServerError; 
                 httpContext.Response.ContentType = "application/json";
 
                 var response = _environment.IsDevelopment() ?
@@ -87,7 +87,7 @@ namespace Ecom.Api.Middleware
         private void ApplySecurity(HttpContext context)
         {
             context.Response.Headers["X-Content-Type-Options"] = "nosniff"; 
-            context.Response.Headers["X-XSS-Protection"] = "1; mode=block"; 
+            context.Response.Headers["X-XSS-Protection"] = "1;mode=block"; 
             context.Response.Headers["X-Frame-Options"] = "DENY"; 
         }
     

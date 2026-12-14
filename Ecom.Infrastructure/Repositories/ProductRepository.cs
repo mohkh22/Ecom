@@ -18,6 +18,38 @@ namespace Ecom.Infrastructure.Repositories
             this.imageService = imageService;
         }
 
+        public async Task<IEnumerable<Product>> GetAllAsync(string sort, int? categoryId)
+        {
+            var query = _context.Products
+                                                 .Include(x => x.Category)
+                                                 .Include(x => x.Photos)
+                                                 .AsNoTracking(); 
+
+
+            if(categoryId.HasValue)
+            {
+                query = query.Where(p => p.CategoryId == categoryId.Value);
+            }
+
+            if (!string.IsNullOrEmpty(sort))
+            {
+                switch (sort)
+                {
+                    case "price_asc":
+                        query = query.OrderBy(p => p.NewPrice);
+                        break;
+                    case "price_desc":
+                        query = query.OrderByDescending(p => p.NewPrice);
+                        break;
+                    default:
+                        query = query.OrderBy(p => p.Name);
+                        break;
+                }
+            }
+
+            return await query.ToListAsync() ;
+        }
+
         public async Task<bool> AddAsync(AddProductDTO addProductDTO)
         {
             if (addProductDTO is null) return false;

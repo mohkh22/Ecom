@@ -14,17 +14,12 @@ namespace Ecom.Api.Controllers
         }
 
         [HttpGet("get-all-product")]
-        public async Task<IActionResult> GetAllProducts()
+        public async Task<IActionResult> GetAllProducts(int? categoryId,string sort="" )
         {
             try
             {
-                var products = await _unitOfWork.ProductRepository.GetAllAsync(x => x.Category, x => x.Photos) ;
-                var result = products.Select(product => product.ToProductDTO()).ToList();
-                if (products is null)
-                {
-                    return BadRequest(ResponseAPI.ErrorResponse("No products found"));
-                }
-                return Ok(ResponseAPI.SuccessResponse(result));
+                var products = await _unitOfWork.ProductRepository.GetAllAsync(sort, categoryId);
+                return Ok(ResponseAPI.SuccessResponse(products));
             }
             catch (Exception ex)
             {
