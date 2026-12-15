@@ -23,6 +23,11 @@ namespace Ecom.Infrastructure.Repositories
             await _context.SaveChangesAsync();
         }
 
+        public async Task<int> CountAsync()
+        {
+            return await _context.Set<T>().CountAsync();
+        }
+
         public virtual async Task DeleteAsync(int id)
         {
            var entity = await _context.Set<T>().FindAsync(id);

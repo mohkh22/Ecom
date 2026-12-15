@@ -3,6 +3,7 @@ using Ecom.Core.Entities;
 using Ecom.Core.Entities.product;
 using Ecom.Core.Interfaces;
 using Ecom.Core.Services;
+using Ecom.Core.Sharing;
 using Ecom.Infrastructure.Data;
 using Microsoft.AspNetCore.Mvc.ModelBinding.Validation;
 using Microsoft.EntityFrameworkCore;
@@ -18,7 +19,7 @@ namespace Ecom.Infrastructure.Repositories
             this.imageService = imageService;
         }
 
-        public async Task<IEnumerable<Product>> GetAllAsync(string sort, int? categoryId)
+        public async Task<IEnumerable<ProductDTO>> GetAllAsync(ProductParams productParams)
         {
             var query = _context.Products
                                                  .Include(x => x.Category)
@@ -26,28 +27,25 @@ namespace Ecom.Infrastructure.Repositories
                                                  .AsNoTracking(); 
 
 
-            if(categoryId.HasValue)
+            if(productParams.CategoryId.HasValue)
             {
-                query = query.Where(p => p.CategoryId == categoryId.Value);
+                query = query.Where(p => p.CategoryId == productParams.CategoryId.Value);
             }
 
-            if (!string.IsNullOrEmpty(sort))
+            if (!string.IsNullOrEmpty(productParams.Sort))
             {
-                switch (sort)
+                query = productParams.Sort switch
                 {
-                    case "price_asc":
-                        query = query.OrderBy(p => p.NewPrice);
-                        break;
-                    case "price_desc":
-                        query = query.OrderByDescending(p => p.NewPrice);
-                        break;
-                    default:
-                        query = query.OrderBy(p => p.Name);
-                        break;
-                }
+                    "price_asc" => query.OrderBy(p => p.NewPrice),
+                    "price_desc" => query.OrderByDescending(p => p.NewPrice),
+                    _ => query.OrderBy(p => p.Name),
+                };
             }
 
-            return await query.ToListAsync() ;
+            query = query.Skip((productParams.PageNumber - 1) * productParams.PageSize)
+                         .Take(productParams.PageSize);
+
+            return await query.Select(x=>x.ToProductDTO()).ToListAsync() ;
         }
 
         public async Task<bool> AddAsync(AddProductDTO addProductDTO)

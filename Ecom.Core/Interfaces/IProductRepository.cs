@@ -1,5 +1,6 @@
 ﻿using Ecom.Core.DTO;
 using Ecom.Core.Entities.product;
+using Ecom.Core.Sharing;
 
 namespace Ecom.Core.Interfaces
 {
@@ -7,6 +8,6 @@ namespace Ecom.Core.Interfaces
     {
         Task<bool> AddAsync(AddProductDTO addProductDTO); 
         Task<bool> UpdateAsync(UpdateProductDTO updatedProductDTO);
-        Task<IEnumerable<Product>> GetAllAsync(string sort, int? categoryId); 
+        Task<IEnumerable<ProductDTO>> GetAllAsync(ProductParams productParams); 
     }
 }

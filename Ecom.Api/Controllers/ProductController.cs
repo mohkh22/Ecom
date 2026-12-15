@@ -2,6 +2,7 @@
 using Ecom.Core.DTO;
 using Ecom.Core.Entities.product;
 using Ecom.Core.Interfaces;
+using Ecom.Core.Sharing;
 using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 
@@ -14,12 +15,13 @@ namespace Ecom.Api.Controllers
         }
 
         [HttpGet("get-all-product")]
-        public async Task<IActionResult> GetAllProducts(int? categoryId,string sort="" )
+        public async Task<IActionResult> GetAllProducts([FromQuery]ProductParams productParams)
         {
             try
             {
-                var products = await _unitOfWork.ProductRepository.GetAllAsync(sort, categoryId);
-                return Ok(ResponseAPI.SuccessResponse(products));
+                var products = await _unitOfWork.ProductRepository.GetAllAsync(productParams);
+                var totalCount = await _unitOfWork.ProductRepository.CountAsync();
+                return Ok(new Pagination<ProductDTO> (productParams.PageNumber, productParams.PageSize, totalCount, products));
             }
             catch (Exception ex)
             {
