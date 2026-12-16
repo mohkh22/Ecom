@@ -3,36 +3,8 @@
   "WorkspaceRootPath": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.core\\sharing\\productparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|solutionrelative:ecom.core\\sharing\\productparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\helper\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\helper\\pagination.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.infrastructure\\ecom.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\ecom.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.core\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|solutionrelative:ecom.core\\interfaces\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A1F723B3-68AC-CCAB-6CED-8B7311695BF2}|Ecom.Infrastructure\\Ecom.Infrastructure.csproj|solutionrelative:ecom.infrastructure\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.core\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{87A2C65C-2C92-4D76-6386-86F7436184CF}|Ecom.Core\\Ecom.Core.csproj|solutionrelative:ecom.core\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|f:\\fullstack\\backend\\projects\\webapi_projects\\ecom\\ecom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEF4CCF5-36C7-D9DB-BB54-E53BCCF60CCA}|Ecom.Api\\Ecom.Api.csproj|solutionrelative:ecom.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -42,117 +14,19 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GenericRepository.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Repositories\\GenericRepository.cs",
-              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Repositories\\GenericRepository.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Repositories\\GenericRepository.cs",
-              "RelativeToolTip": "Ecom.Infrastructure\\Repositories\\GenericRepository.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAIwBsAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T23:45:08.118Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Ecom.Infrastructure",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Ecom.Infrastructure.csproj",
-              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Ecom.Infrastructure.csproj",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Ecom.Infrastructure.csproj",
-              "RelativeToolTip": "Ecom.Infrastructure\\Ecom.Infrastructure.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-15T23:45:02.601Z",
-              "EditorCaption": "",
-              "OwnerCaption": "Ecom.Infrastructure"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IGenericRepository.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Interfaces\\IGenericRepository.cs",
-              "RelativeDocumentMoniker": "Ecom.Core\\Interfaces\\IGenericRepository.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Interfaces\\IGenericRepository.cs",
-              "RelativeToolTip": "Ecom.Core\\Interfaces\\IGenericRepository.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAywBEAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T23:44:45.816Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ProductParams.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Sharing\\ProductParams.cs",
-              "RelativeDocumentMoniker": "Ecom.Core\\Sharing\\ProductParams.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Sharing\\ProductParams.cs*",
-              "RelativeToolTip": "Ecom.Core\\Sharing\\ProductParams.cs*",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAgwAcAAAAgAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Ecom.Api\\Program.cs",
+              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Program.cs",
+              "RelativeToolTip": "Ecom.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T23:37:15.261Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Pagination.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Helper\\Pagination.cs",
-              "RelativeDocumentMoniker": "Ecom.Api\\Helper\\Pagination.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Helper\\Pagination.cs",
-              "RelativeToolTip": "Ecom.Api\\Helper\\Pagination.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T23:36:14.317Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ProductRepository.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
-              "RelativeDocumentMoniker": "Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
-              "RelativeToolTip": "Ecom.Infrastructure\\Repositories\\ProductRepository.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowB8AAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T22:59:11.693Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "IProductRepository.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Interfaces\\IProductRepository.cs",
-              "RelativeDocumentMoniker": "Ecom.Core\\Interfaces\\IProductRepository.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Core\\Interfaces\\IProductRepository.cs",
-              "RelativeToolTip": "Ecom.Core\\Interfaces\\IProductRepository.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAcwAoAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T22:59:00.899Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductController.cs",
-              "DocumentMoniker": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Controllers\\ProductController.cs",
-              "RelativeDocumentMoniker": "Ecom.Api\\Controllers\\ProductController.cs",
-              "ToolTip": "F:\\fullstack\\BackEnd\\Projects\\WebAPI_Projects\\Ecom\\Ecom.Api\\Controllers\\ProductController.cs",
-              "RelativeToolTip": "Ecom.Api\\Controllers\\ProductController.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAADwvxEAAABQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T22:58:18.676Z",
+              "WhenOpened": "2026-12-16T22:16:26.325Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
